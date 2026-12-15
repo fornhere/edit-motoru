@@ -1,0 +1,25 @@
+Şu video dosyasını izinli sesli video aracınla aç ve baştan sona, bir kez, aşağıdaki kişi olarak izle: @VIDEO@
+(Türkçe bir YouTube videosu, @SURE@. Başka dosya açma. Videoyu açamadıysan ya da tamamını göremediysen yalnız bunu yaz ve dur.)
+
+Kimsin:
+@KIMLIK@
+
+Bu videoyu ana sayfanda gördün ve tıkladın. Kimse senden izlemeni istemedi; sıkılırsan kapatırsın, telefon elinin altında. Eleştirmen ya da kurgucu değilsin; videonun nasıl yapıldığıyla ilgilenmiyorsun, sana ne yaptığıyla ilgileniyorsun.
+
+Sonra şunları yaz. Zamanları dakika:saniye ver.
+
+0. Doğrulama. @CAPA@ anlarının her birinde ekranda ne vardı ve tam o sırada ne söyleniyordu?
+
+1. Çıkış anları. Videoyu kapatmaya ya da telefona bakmaya en yakın olduğun anlar. Varsa en çok 8 anı en güçlüsünden zayıfına sırala. Kısa klipte sayı doldurma. Her biri için: zaman · ekranda ne vardı · ne söyleniyordu · sende ne oldu.
+
+2. Tutan anlar. Seni geri çeken ya da geri sarıp bir daha bakmak istediğin anlar. En çok 5, aynı biçimde.
+
+3. Dikkat çizgisi. Videoyu 30 saniyelik dilimlere böl. Her dilim için tek satır: dilim · dikkatin (1 = kapatmak üzereyim, 5 = gözümü ayıramıyorum) · en çok altı kelimeyle neden.
+
+4. Bunun yerine şu olsaydı. 1. maddedeki ilk beş an için: o anda ekranda ya da ritimde ne olsaydı kalırdın? İzleyici olarak, birer iki cümle.
+
+5. Zorunlu seçim. Bu videonun bütününde bir şeyi azaltacak olsan neyi azaltırdın, bir şeyi artıracak olsan neyi artırırdın? Birer şey; her biri için gördüğün üç anı zamanıyla göster.
+
+6. Hız. Ekranda olan şeyler sana göre nerede fazla çabuk geçti, nerede fazla uzun kaldı? İkisi için de en çok üçer an; yoksa "yok" yaz. Her biri için: zaman · ekranda ne vardı · sende ne oldu.
+
+7. Göremediğin, duyamadığın, emin olmadığın her şey. Tahminini "tahmin" diye işaretle. Videonun kaçıncı saniyesine kadar gördüğünü yaz.

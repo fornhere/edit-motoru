@@ -1,0 +1,17 @@
+{
+  "fps": 30,
+  "bolumler": [
+    {
+      "ad": "ilk",
+      "video": "ilk.mp4",
+      "kare": 60,
+      "atif": "ilk.json"
+    },
+    {
+      "ad": "son",
+      "video": "son.mp4",
+      "kare": 60,
+      "atif": "son.json"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ad": "Örnek • iki bölüm",
+  "fps": 30,
+  "konusma": "konusma.wav",
+  "yon": "Bir işlemin öncesi ve sonrasını aynı kadrajda göster.",
+  "ses_yonu": "Konuşmayı açık tut. Örnekte sessiz ses izi var.",
+  "bolumler": [
+    {
+      "ad": "ilk",
+      "bas": 0,
+      "kare": 60,
+      "ufuk": "Ham kaydı göster."
+    },
+    {
+      "ad": "son",
+      "bas": 60,
+      "kare": 60,
+      "ufuk": "Sonucu göster."
+    }
+  ],
+  "referanslar": []
+}
