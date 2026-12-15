@@ -1,22 +1,55 @@
 {
-  "ad": "Örnek • iki bölüm",
+  "ad": "Görüntüde ne değişti?",
   "fps": 30,
   "konusma": "konusma.wav",
-  "yon": "Bir işlemin öncesi ve sonrasını aynı kadrajda göster.",
-  "ses_yonu": "Konuşmayı açık tut. Örnekte sessiz ses izi var.",
+  "yon": "Birbirine benzeyen iki görüntü arasındaki farkı izleyici kendisi bulsun.",
+  "iz": "İlk bölümde seçtiğimiz renk şeridini ikinci görüntüde yeniden arıyoruz.",
+  "ses_yonu": "Bu teknik örnek sessiz. Ses ekleme.",
   "bolumler": [
     {
       "ad": "ilk",
       "bas": 0,
       "kare": 60,
-      "ufuk": "Ham kaydı göster."
+      "ufuk": "Hangi rengi gözümle takip edebilirim?",
+      "bakis": {
+        "kesif": "Kırmızı şerit solda.",
+        "dil": "İlk görüntü kadrajı doldursun.",
+        "cikis": "Kırmızının hangi kenarda olduğunu hatırlıyorum."
+      },
+      "sahneler": [
+        {
+          "sn": 0, "tur": "goster",
+          "odak": "Sol kenardaki kırmızı şerit",
+          "sahne": "Renkler kendi düzeninde duruyor.",
+          "etki": "İkinci görüntüyü karşılaştırmak için bir yer seçtim."
+        }
+      ],
+      "referanslar": [
+        {"kaynak": "ilk.mp4", "anlar": [0.2, 1.6], "neden": "İlk klipte şeridin yerini kontrol et."}
+      ]
     },
     {
       "ad": "son",
       "bas": 60,
       "kare": 60,
-      "ufuk": "Sonucu göster."
+      "ufuk": "Aynı görüntüyü mü izliyorum?",
+      "bakis": {
+        "kesif": "Renklerin sırası tersine dönmüş.",
+        "dil": "Doğrudan ikinci görüntüye kes. İzleyiciye karşılaştırma zamanı ver.",
+        "cikis": "Kırmızı sağ kenarda. Aynalama farkını gördüm."
+      },
+      "sahneler": [
+        {
+          "sn": 2, "son_sn": 4, "tur": "olay",
+          "beklenti": "Kırmızı yine solda kalacak.",
+          "odak": "Aynı kırmızı şerit",
+          "sahne": "İkinci görüntüde kırmızı karşı tarafta.",
+          "etki": "Görüntünün yatay çevrildiğini renklerden anladım."
+        }
+      ],
+      "referanslar": [
+        {"kaynak": "son.mp4", "sn": 0.5, "neden": "Aynalanan klipte sağ kenara bak."}
+      ]
     }
-  ],
-  "referanslar": []
+  ]
 }

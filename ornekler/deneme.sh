@@ -14,7 +14,13 @@ for a in ilk son; do
   if [ "$a" = son ]; then filter=hflip; fi
   ffmpeg -v error -f lavfi -i testsrc2=s=1920x1080:r=30 -vf "$filter" -frames:v 60 -c:v libx264 -preset ultrafast -threads 4 -pix_fmt yuv420p "$a.mp4"
 done
-python3 "$K/scripts/prova.py" plan.json hazirlik
+python3 "$K/scripts/prova.py" --ufuk plan.json hazirlik
+for belge in UFUK FIKIRLER BAKIS ufuk-ilk ufuk-son yon-ilk yon-son SES; do
+  test -s "hazirlik/$belge.md"
+done
+test -s hazirlik/kare-03.jpg
+grep -Fq 'Kırmızının hangi kenarda olduğunu hatırlıyorum.' hazirlik/yon-son.md
+echo "Bölüm ufukları ve kontrol notları $T/hazirlik"
 bash "$K/scripts/serbest/tam_birlestir.sh" bolumler.json konusma.wav "son kurgu" test
 V="son kurgu/tam-test-1080p.mp4"
 python3 "$K/scripts/goz.py" "$V" 0 4 pano.jpg --fps 4

@@ -21,18 +21,23 @@ PCM WAV, 48 kHz ve 30 kare/sn kullandığında bir kare 1.600 ses örneğidir. S
 
 ## 4. Gövdeyi kur
 
-Aynı ana sesi, onaylı açılışı, referansları ve ortak yönü kullan. Her bölümün o bölümde izleyicinin anlayacağı bir işi olsun. `plan.json` içine kare sayılarını yaz. [Yönetim](YONETIM.md) belgesindeki prova aracını kullanarak `saat.json` ve yön dosyalarını çıkar. `bas` dahildir, `bit` hariçtir. Her yönetmen bölümüne düşen ses aralığını aynı saatten alır. Ortak geçişleri `DIKIS.md` içinde kararlaştır.
+Onaylanan açılıştan gövdeye geçen işi ve görsel tercihleri belirle. [Örnek plandaki](../ornekler/plan.json) alanları kendi konuşmana ve görüntülerine göre doldur. Dosya yolları planın konumuna göre çözülür. Bölüm sorusu, keşif, anlatım, çıkış ve saniyelerin açıklaması [hazırlık aracında](YONETIM.md#hazırlık-aracı). Aşağıdaki örneklerde `SKILL` değişkenini kurulu skill dizinine ayarla. Komutları kendi proje klasöründe çalıştır. Hazırlık için yeni bir çıktı dizini kullan.
+
+```bash
+python3 "$SKILL/scripts/prova.py" --ufuk plan.json hazirlik-v1
+```
+
+`UFUK.md` ile hikâyeyi, `FIKIRLER.md` ile seçili anları gözden geçir. Her yönetmene kendi bölüm ufkunu, ilgili yönü ve kaynaklarını ver. `saat.json` içinde `bas` dahil, `bit` hariç. Her yönetmen bölümüne düşen ses aralığını aynı saatten alır. Ortak geçişleri `DIKIS.md` içinde kararlaştır.
 
 Her bölümde gerçek ekran, hareketli grafik veya sade anlatımdan hangisinin işe yaradığını seç. Ajana sahne kodunu kurdur. Kare sayısı tam, ses hizası sabit, aynı çözünürlükte bölüm videoları oluştur. Efektleri ayrı katmanda tut. [Örnek bölüm listesini](../ornekler/bolumler.json) gerçek dosyalarla doldur. Künye için kaynakları, lisansı ve görünme aralıklarını kaydet. Ortak ses veya hazır miksle [tam videoyu birleştir](ASTRA.md#üretim-ve-teslim). Bu örnekte araç ve çıktı yollarını kendi ortamına göre belirle.
 
 ```bash
-python3 "$SKILL/scripts/prova.py" plan.json hazirlik-v1
 bash "$SKILL/scripts/serbest/tam_birlestir.sh" bolumler.json miks.wav teslim v1
 ```
 
 ## 5. Son göz
 
-Bitmiş dosyayı, kapsamı ve birkaç kontrol anını yeni başlayan ile deneyimli izleyici için ayrı hazırla. Çözümü, önceki yorumu ve kimin yaptığı bilgisini paylaşma. “İlk nerede sıkıldın, neden?” diye sor. Yalnızca kare görebildiysen bunu açıkça yaz. İzleyici yorumunu gerçek videoda doğrula. Kusurlu anı düzelt, çevresindeki geçişleri ve sesi tekrar kontrol et. Kullanıcıya son MP4’ü, önizlemeyi ve kalan belirsizlikleri ver. Yayınlama ayrı bir karardır.
+Bitmiş dosyayı, kapsamı ve birkaç kontrol anını yeni başlayan ile deneyimli izleyici için ayrı hazırla. Çözümü, önceki yorumu ve kimin yaptığı bilgisini paylaşma. “İlk nerede sıkıldın, neden?” diye sor. Yalnızca kare görebildiysen bunu açıkça yaz. İzleyici yorumunu gerçek videoda doğrula. Sonra `BAKIS.md` ile karşılaştır. Seyircinin umduğun ayrıntıyı ne zaman gördüğünü, hangi bilgiye vakit kalmadığını yaz. Kusurlu anı düzelt, çevresindeki geçişleri ve sesi tekrar kontrol et. Kullanıcıya son MP4’ü, önizlemeyi ve kalan belirsizlikleri ver. Yayınlama ayrı bir karardır.
 
 ## Tur
 

@@ -1,47 +1,39 @@
-# Kadro ve huy
+# Sahne kararları
 
-Burada sahne kurma yöntemi var. Kanalın renklerini, varlıklarını, örneklerini ve ses tercihlerini proje sahibi belirler.
+Kullanıcının kendi kaydı, anlatımı ve onaylı örnekleriyle başla. Buradaki örnekler düşünme biçimini gösterir. Bunları kullanıcının zevk klasörüne kaydetme.
 
-## Tek cümle
+## Önce bütün film
 
-Dünya bir yer değildir. Her videoda anlatılan işin kendisi sahnedir; kanalın küçük ailesi o sahnenin üstünde iş yapar; videonun konusundan doğan bir nesne baştan sona taşınır. Gerisi her videoda değişir.
+İzleyici ilk karede neyi merak ediyor? Sonunda hangi işi yapabilecek, hangi soruyu cevaplayacak veya neyi farklı yorumlayacak? Bu değişimi gözle takip edebileceğimiz yerleri bul. Bir ders boyunca aynı belgenin iyileşmesini izleyebiliriz. Bir röportaj boyunca ilk duyduğumuz cevabın anlamı değişebilir. Konu başka bir yapı istiyorsa onu seç.
 
-## Sabitler (her videoda, her parçada)
+Her bölüme girmeden önce önceki bölümden ne kaldığını düşün. Bir bilgiyi ilk kez gördüğümüz anla gerçekten kullandığımız anı ayırt et. İkinci bölümde gösterdiğimiz şey zaten biliniyorsa bu defa neden geri geldiğini bul.
 
-1. **İşin kendisi sahnedir.** Anlatılan şeyin gerçek ekranı ya da gerçek çıktısı kadrajı doldurur ve olay onun üstünde oynanır. Bir dekorun içindeki küçük ekran olmaz. Koyu ve küçük yazılı bir arayüz açılır açılmaz üstünde bir şey olmalı; boş bekleyen ekran izleyiciyi kaçırır.
-2. **Aile aktördür.** Kanalın onaylı şekillerini kullan. Logo, etiket veya ışık halkası sahnede bir iş yapar. Zemin değişince rengi de değişir.
-3. **Videonun bir nesnesi vardır.** Konudan doğar, dışarıdan getirilmez (ikinci beyinde bir not, Antigravity'de imleç). Başta görünür, taşınır ya da dönüşür, sonda geri gelir.
-4. **Az yazı, tek dev vurgu.** Paragraf, liste, altyazı yok. Bir parçada kadrajı dolduran tek kelime ya da tek sayı olur ve neye ait olduğu aynı karede belli olur. Etiket hapı azdır ve kısadır.
-5. **Bir kırılma.** Her parçada beklenmeyen bir an: ölçek, zemin, boyut ya da kural birden değişir. En iyi kırılma, izleyicinin az önce gördüğü hareketin aynısının bu kez ters sonuç vermesidir.
+## Bir işin içinden sahne çıkar
 
-## Gösterme ölçüsü
+Bir tabloyu denetlediğini düşün. Anlatıcı “Hatayı bulduk” deyip devam ediyor. İlk sırada kimin olduğunu görmemişsek, düzeltilen toplamların sonucu değiştirdiğini de anlayamayız. Önce ilk sıralamanın okunmasına zaman ver. Hatalı hücreyi ve düzeltmeyi izle. İkinci sıradaki satırın birinci olduğunu görene kadar aynı işte kal. Bu sırada anlatıcı sonraki cümleye geçmiş olabilir.
 
-Her sahne bir fikri taşır. Bir fikir bir sahne alır; aynı fikrin yan cümleleri ayrı görsel almaz, sahnenin içinde gelişir. Sınav: ses kapalıyken ne anlatıldığı çıkıyor mu.
-- Bir sahnede aynı anda tek bir şey izlenir. İki gerçek iş yan yana konunca göz başlıklara takılır, asıl olan kaçar.
-- Bir fikir "şu, şunu değiştirdi" diyorsa değişen şey aynı nesnenin önceki ve sonraki hâli olarak görünür; yoksa fikir sessizde kaybolur.
-- Görüntü sözün önüne geçmez: bir olay, onu anlatan kelimeden belirgin biçimde önce olursa izleyici ne olduğunu sonradan anlar.
-- Sahne içinde hareket durmaz; ama her kelimeye yeni bir şey de atılmaz.
+Bu örnekte gözün izleyeceği şey belirli bir satır. Başka bir videoda o işi bakış, bir cümle, kesilmeden devam eden ses veya yapılan bir tercih görebilir. Gerçek malzemeyi açıp anlamın değiştiği anı seç. Kayıt yoksa örneği açıkça canlandırma olarak göster veya ilgili fikri anlatıcıya bırak.
 
-## Maskot varsa
+## O an neye ihtiyaç var?
 
-Maskot konuk oyuncudur. Göründüğünde bir şey yapar ya da bir şeye tepki verir; dikilmez. Aynı poz iki kez kullanılmaz. Bir videoda çok, bir parçada hiç olabilir. O yüzden az ama akılda kalacak yerde.
+- **İşlem.** Ekran kaydını okunur boyutta aç. Bir yeri işaretlemek gerekiyorsa izleyicinin bakacağı satırı, seçimi veya imleci kısa süre öne çıkar. Küçük bir ekranı kadrajda gezdirme.
+- **Keşif.** Önceki durumu hatırlat. Farkın ortaya çıkmasına ve sonucunun okunmasına vakit tanı. Anlatıcıdan önce fark etmek hikâyeyi güçlendiriyorsa ipucunu erken gösterebilirsin.
+- **Görüş.** Söz önemliyse bakışı sakinleştir. Bir düşünce birkaç cümle boyunca gelişebilir. Her yan cümlede başka bir simge, etiket veya resim açma.
+- **Geçiş.** Önceki sahneden bir hareket, bakış, ses veya yanıtsız soru devral. Yeni sahnenin açılmasıyla ne öğrendiğimizi kontrol et. Konu gerçekten değişiyorsa düz kes.
+- **Sonuç.** Çıktıyı tek başına göster. Gerekirse kadrajı tut. Anlam yerleştiğinde çık. Fazladan hareketi kaldırıp aynı anı yeniden değerlendir.
 
-## Değişkenler (her videoda başka)
+Bunlar ihtiyaca göre seçilecek yollar. Video başına belirli sayıda sürpriz, büyük yazı, kesme, karakter ya da efekt gerekmez.
 
-Zemin ve palet (karakterli ve doygun; soluk krem ya da gri ancak anlamı varsa; renk anlam taşıyabilir), videonun nesnesi, geçiş dili, yazının türü, tempo eğrisi, maskotun payı ve pozu.
+## Kimlik ve ses
 
-## Sabit olmayan
+Ortak görünümü kullanıcının onayladığı video içi örnekten öğren. Renge ve çizime tek kareden bakabilirsin. Hareket için giriş, değişim ve sonucu birlikte incele. Bir sahnedeki mizanseni bütün bölümlere yayma.
 
-Bir mekân, bir dekor, tek bir malzeme. Bir videoda tutan dünya kimlik diye taşınmaz.
+Maskot varsa o anda ne yaptığını ve sonraki planı nasıl etkilediğini belirle. Örneğin bir sonucu çoktan kutlayan karakterin duraksaması izleyiciyi yanlış sayıya baktırabilir. Karakterin rolü yoksa sahnede görünmesi gerekmez.
 
-## Brief düzeni (yapıcı Astra iken)
+Konuşmayı, izinli ses efektlerini ve son miksi ayrı tut. Kullanıcı sessizlik istediyse koru. Her harekete ses ekleme. Aynı ses tekrarlandığında aynı anlama gelip gelmediğini dinle.
 
-Sahnenin ana fikri açık olacak, ölçülü doküman kısıtlamayacak.
-- **Danışman ne gösterileceğini yazar:** parçanın sahnesi, ailesi, nesnesi; fikir fikir hangi sözde ekranda ne olduğu; tek dev vurgu; kırılma; maskot var mı, hangi pozla; zemin ailesi; gerçek malzemenin yolu. Net ve eksiksiz.
-- **Astra nasıl hareket edeceğine karar verir:** süre, eğri, kamera, kadraj, ölçek, geçiş, renk değeri, yazı.
-- **Fikre itiraz açıktır:** Astra bir sahnenin anlatmadığını görürse asıl teslimi brief'e göre kurar, itirazını saniyesiyle yazar, isterse kendi sürümünü ayrı dosya olarak ekler. Küçük düzeltmeleri SAPMA diye bildirir.
-- **Önce kısa parça:** yeni bir videoda sistem önce 15–20 saniyede sınanır, kullanıcının önüne o gider.
+## Yönetmene aktarım
 
-## Ses
-
-Başlangıç düzeni konuşma ve efektlerden oluşur. Kullanıcının sessizlik isteğine uy. Efektler tek bir aileden gelir ve aynı ses aynı anlamı taşır (seç ya da gönder, yanlış, dev vurgu). Ağır vuruş parçada bir kez, dev vurguda. Efekt izi ayrı bir ses yönetmeninin işidir; kurgu konuşmalı teslim edilir ve olay zamanlarını verir. Parçalar arasında konuşma düzeyi eşit tutulur.
+- Yaratıcı yönetmen bölümün sorusunu, kaynaklarını, beklenen keşfi ve bir sonraki bölüme geçişi verir. Yan yana kalması gereken anları işaretler.
+- Bölüm yönetmeni kadrajı, hareketi ve kesin zamanlamayı seçer. Fikir malzemeyle uyuşmuyorsa uygulamadan önce somut bir alternatif önerir. Onaylı parçayı kendiliğinden değiştirmez.
+- [Bölüm ufkunu ve sahne planını](YONETIM.md#hazırlık-aracı) hazırladıktan sonra bir açılış ve uzun işlerde gövdeden zor bir an üzerinde sına. Önizlemede sesi kapatıp bakışın gittiği yeri kontrol et. Ardından sesli izle. Özellikle dinlemeye dayalı bir sahneyi sessiz kareler üzerinden yargılama.

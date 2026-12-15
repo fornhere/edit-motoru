@@ -4,7 +4,7 @@ Araç yolları beceri köküne göre. Video projeleri kendi kurgu klasöründe �
 
 ## Asset kimliği
 
-Kapak ve kurgu ayrı görsel kaynaklar. Bir kanal kapağı sahnede gösterilebilir. Kurgu için seçilen aileyi doğrularken önceki videodan bir kare ile yeni sahneyi yan yana incele. Örneğin bir klasöre bakarken kenar ışığına, içinden çıkan işe, etiketin oranına ve hareketin nasıl sonlandığına bak. Yeni nesneleri ve kamera fikrini sahnenin ihtiyacına göre tasarla.
+Kapak ve kurgu ayrı görsel kaynaklar. Bir kanal kapağı sahnede gösterilebilir. Kurgu için seçilen aileyi doğrularken önceki videodan giriş, değişim ve sonuç anlarını yeni sahnenin aynı aşamalarıyla karşılaştır. Tek kare çizimi gösterir. Bir geçişi değerlendirmek için kesiti kendi hızında izle. Örneğin bir klasöre bakarken kenar ışığına, içinden çıkan işe, etiketin oranına ve hareketin nasıl sonlandığına bak. Yeni nesneleri ve kamera fikrini sahnenin ihtiyacına göre tasarla.
 
 ## Ses ve kare sözleşmesi
 
